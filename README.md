@@ -161,6 +161,8 @@
 - [Bustle](https://apps.gnome.org/Bustle) - D-Bus activity viewer that draws diagram sequences. ![GNOME Circle][GNOME Circle]
 - [Embellish](https://flathub.org/apps/io.github.getnf.embellish) - Application to install and manage Nerd Fonts on the system.
 - [Resources](https://apps.gnome.org/Resources) - Monitor for system resources and processes that can terminate graphical applications and processes. ![GNOME Circle][GNOME Circle]
+- [Bordeaux GNOME](https://github.com/hamza-gouda1/bordeaux-gnome) - Burgundy GNOME design system with a native Rust GTK4/Libadwaita Studio control center, WCAG-verified variants, and GLSL shell effects.
+- [Asusius](https://github.com/hamza-gouda1/asusius) - GTK4/Libadwaita control application for ASUS TUF and ROG laptops covering thermal profiles, fan curves, Aura RGB, GPU mode, and charge limits.
 
 ### Utilities
 
