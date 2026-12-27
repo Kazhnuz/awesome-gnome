@@ -161,6 +161,7 @@
 - [Bustle](https://apps.gnome.org/Bustle) - D-Bus activity viewer that draws diagram sequences. ![GNOME Circle][GNOME Circle]
 - [Embellish](https://flathub.org/apps/io.github.getnf.embellish) - Application to install and manage Nerd Fonts on the system.
 - [Resources](https://apps.gnome.org/Resources) - Monitor for system resources and processes that can terminate graphical applications and processes. ![GNOME Circle][GNOME Circle]
+- [Repaint](https://github.com/MohammedAMohsen/repaint-themes) - Recolors Ubuntu's Yaru theme across the shell, GTK apps and terminal, from 45 palettes or your wallpaper.
 
 ### Utilities
 
